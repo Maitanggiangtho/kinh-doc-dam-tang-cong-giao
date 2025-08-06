@@ -24,6 +24,7 @@
 
 # 2\. Ý nghĩa của việc đọc kinh trong tang lễ Công giáo
 
+Xem thêm: https://maitanggiangtho.vn/kinh-doc-dam-tang-cong-giao/
 # Theo giáo lý Công giáo, sự chết không phải là chấm dứt mà là bước vào cuộc sống vĩnh cửu. Vì vậy, việc đọc kinh có ý nghĩa:
 
 # 
